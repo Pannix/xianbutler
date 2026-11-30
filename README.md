@@ -1,3 +1,22 @@
+<p align="center">
+  <img src="frontend/public/logo.png" width="120" alt="XianButler Logo" />
+</p>
+
+# XianButler (闲掌柜)
+
+**Smart Delivery & Shop Butler System** · An Xianyu multi-account operations workbench built with Go + React.
+
+> **XianButler** is a commercial customized workbench for Xianyu sellers. It adds brand redesign, a precise-blue theme, functional upgrades, order-delivery stability fixes, and exclusive features: the **Flow Board** and **Selection Log**.
+
+**Highlights:** Flow Board (stock → listed → sold → restock) · Selection Log · smart order-ID fallback for `ORDER_NOT_EXIST` · precise-blue `#2563EB` theme · upstream v1.0.16+ features · full brand consolidation.
+
+[中文介绍](README.zh-CN.md)
+
+---
+
+<details>
+<summary>Upstream Ydisks Xianyu Helper documentation (credit to the original author)</summary>
+
 # Ydisks Xianyu Helper
 
 An Xianyu multi-account management, messaging, and automated-delivery system built with Go and React.
@@ -454,3 +473,9 @@ Chain (BSC, BEP-20):
 ![USDT and USDC sponsor QR code on BNB Smart Chain (BEP-20)](docs/img/sponsor-bsc.png)
 
 Send USDT or USDC only on BNB Smart Chain (BEP-20). Transfers on other networks may be lost.
+
+</details>
+
+---
+
+**XianButler** customized edition · Brand and enhancements maintained by this repository · Based on upstream [Christ9038/Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper).

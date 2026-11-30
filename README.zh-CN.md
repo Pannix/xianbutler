@@ -1,3 +1,27 @@
+<p align="center">
+  <img src="frontend/public/logo.png" width="120" alt="闲掌柜 XianButler Logo" />
+</p>
+
+# 闲掌柜 XianButler
+
+**智能发货与店铺管家系统** · 基于 Go + React 的闲鱼多账号运营工作台
+
+> **闲掌柜 XianButler** 是面向闲鱼卖家的商业化定制工作台。在官方版基础上做了品牌重塑、精密蓝视觉、功能增补与订单稳定性修复，并新增独有的**流转看板**与**选品日志**。
+
+### 闲掌柜定制特性
+
+- **流转看板** — 入库 → 在架 → 售出 → 补货，一眼看清哪些该补货、哪些压仓
+- **选品日志** — 给每件商品记录验货结论与选品依据，本地持久化，随时复盘
+- **订单号智能回退** — 发货遇 `ORDER_NOT_EXIST` 时自动匹配平台认可订单号重试，告别发货失败
+- **精密蓝视觉** — 统一 SaaS 品牌蓝 `#2563EB`，深色模式守护纯灰契约
+- **库存调整 / 就地建卡密 / 整数分金额** — 合并上游 v1.0.16 之后的全部功能改进
+- **完全品牌化** — 名称、Logo、favicon、更新通道全部收拢为独立品牌
+
+---
+
+<details>
+<summary>以下为上游原版 Ydisks 闲鱼助手文档（鸣谢原作者）</summary>
+
 # Ydisks闲鱼助手（中文）
 
 基于 Go 与 React 构建的闲鱼多账号管理、消息回复与自动发货系统
@@ -823,3 +847,9 @@ go run ./cmd/server -init-admin -db data/xianyu_data.db -admin-password '新密�
 ![BNB Smart Chain（BSC，BEP-20）网络 USDT/USDC 赞助二维码](docs/img/sponsor-bsc.png)
 
 USDT 和 USDC 均请仅通过 BNB Smart Chain（BEP-20）网络转账；使用其他网络可能导致资金无法找回。
+
+</details>
+
+---
+
+**闲掌柜 XianButler** 定制版 · 品牌与增强功能由仓库维护者开发 · 基于 [Christ9038/Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper) 上游项目。
