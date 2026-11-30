@@ -11,7 +11,7 @@ describe('NewVersionBadge', /* 当前回调验证新版本徽标的链接与变�
     const links = screen.getAllByRole('link', { hidden: true });
     expect(links).toHaveLength(2);
     for (const link /* link 是单个 Release 链接 */ of links) {
-      expect(link.getAttribute('href')).toBe('https://github.com/Pannix/monster-xianyu-workbench/releases/tag/v1.2.3');
+      expect(link.getAttribute('href')).toBe('https://github.com/Pannix/xianbutler/releases/tag/v1.2.3');
       expect(link.getAttribute('target')).toBe('_blank');
       expect(link.getAttribute('rel')).toContain('noopener');
     }
@@ -27,6 +27,6 @@ describe('NewVersionBadge', /* 当前回调验证新版本徽标的链接与变�
 
   test('箭头链接会转义特殊字符的标签', /* 当前回调验证 URL 转义。 */ () => {
     render(<NewVersionBadge latestVersion="v1/../x" />);
-    expect(screen.getAllByRole('link', { hidden: true })[0].getAttribute('href')).toBe('https://github.com/Pannix/monster-xianyu-workbench/releases/tag/v1%2F..%2Fx');
+    expect(screen.getAllByRole('link', { hidden: true })[0].getAttribute('href')).toBe('https://github.com/Pannix/xianbutler/releases/tag/v1%2F..%2Fx');
   });
 });

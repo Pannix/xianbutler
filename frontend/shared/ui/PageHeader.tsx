@@ -10,8 +10,8 @@ interface PageHeaderProps {
 export const PageHeader: React.FC<PageHeaderProps> = ({ title, description, children }) => (
   <header className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
     <div className="min-w-0">
-      <h1 className="text-3xl font-extrabold tracking-tight text-gray-900">{title}</h1>
-      {description && <p className="mt-2 text-base font-medium text-gray-500">{description}</p>}
+      <h1 className="text-2xl font-bold tracking-tight text-ink">{title}</h1>
+      {description && <p className="mt-1.5 text-sm text-muted">{description}</p>}
     </div>
     {children}
   </header>

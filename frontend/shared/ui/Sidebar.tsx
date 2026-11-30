@@ -60,13 +60,13 @@ const Sidebar: React.FC<SidebarProps> = ({
     : buildInfo.version;
 
   return (
-    <aside className={`fixed inset-y-0 left-0 z-20 flex flex-col border-r border-slate-200/80 bg-white/95 shadow-sidebar backdrop-blur-xl transition-[width] duration-300 ${collapsed ? 'w-16' : 'w-64'}`}>
-      <div className={`flex h-20 items-center border-b border-slate-100 ${collapsed ? 'justify-center px-2' : 'gap-3 px-5'}`}>
+    <aside className={`fixed inset-y-0 left-0 z-20 flex flex-col border-r border-line bg-surface/95 shadow-sidebar backdrop-blur-xl transition-[width] duration-300 ${collapsed ? 'w-16' : 'w-64'}`}>
+      <div className={`flex h-20 items-center border-b border-line ${collapsed ? 'justify-center px-2' : 'gap-3 px-5'}`}>
         <YdisksBrandIcon sizeClass="h-10 w-10" />
         {!collapsed && (
           <div className="min-w-0 leading-tight">
-            <div className="truncate text-base font-black tracking-tight text-slate-950">{BRAND_NAME}</div>
-            <div className="mt-1 text-[10px] font-extrabold uppercase tracking-[0.22em] text-sky-600">{BRAND_SUBTITLE}</div>
+            <div className="truncate text-base font-bold tracking-tight text-ink">{BRAND_NAME}</div>
+            <div className="mt-1 text-[10px] font-bold uppercase tracking-[0.22em] text-brand">{BRAND_SUBTITLE}</div>
           </div>
         )}
       </div>

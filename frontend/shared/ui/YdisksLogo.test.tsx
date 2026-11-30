@@ -7,7 +7,7 @@ describe('YdisksLogo', /* 当前回调处理用户交互或异步状态变化。
     // html 渲染后的 HTML。
     const html = renderToStaticMarkup(<YdisksLogo />);
     expect(html).toContain('viewBox="0 0 256 256"');
-    expect(html).toContain('M121.73,57.0003');
+    expect(html).toContain('M128,20 C150,34 178,42 208,46');
     expect(html).toContain('fill="currentColor"');
   });
 

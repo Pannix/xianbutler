@@ -42,8 +42,8 @@ export const OrderFilterBar: React.FC<OrderFilterBarProps> = ({
   const handleSearchChange = (event: React.ChangeEvent<HTMLInputElement>) => onSearchChange(event.target.value);
 
   return (
-    <div className="p-4 border-b border-gray-50 flex flex-col md:flex-row gap-4 justify-between items-center bg-surface-muted">
-      <div className="flex gap-1 p-1 bg-gray-200/50 rounded-xl overflow-x-auto max-w-full">
+    <div className="p-4 border-b border-line flex flex-col md:flex-row gap-4 justify-between items-center bg-surface-muted">
+      <div className="flex gap-1 p-1 bg-surface rounded-xl border border-line overflow-x-auto max-w-full">
         {orderStatusOptions.map(
           // option 是当前订单状态筛选标签配置。
           option => (
@@ -51,7 +51,7 @@ export const OrderFilterBar: React.FC<OrderFilterBarProps> = ({
               key={option.key}
               data-status={option.key}
               onClick={handleStatusClick}
-              className={`px-5 py-2 rounded-lg text-sm font-bold transition-all whitespace-nowrap ${filter === option.key ? 'bg-white text-ink shadow-sm' : 'text-gray-500 hover:text-gray-700'}`}
+              className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all whitespace-nowrap ${filter === option.key ? 'bg-brand text-on-accent shadow-brand-soft' : 'text-muted hover:bg-surface-muted hover:text-ink'}`}
             >
               {option.label}
             </button>
@@ -60,12 +60,12 @@ export const OrderFilterBar: React.FC<OrderFilterBarProps> = ({
       </div>
       <div className="flex w-full md:w-auto flex-col md:flex-row gap-3">
         <div className="relative">
-          <UserIcon className="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none" />
+          <UserIcon className="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-muted pointer-events-none" />
           <select
             aria-label="按账号筛选订单"
             value={accountFilter}
             onChange={handleAccountChange}
-            className="ios-input pl-10 pr-9 py-2.5 rounded-xl w-full md:w-56 bg-white border-none shadow-sm"
+            className="ios-input pl-10 pr-9 py-2.5 rounded-xl w-full md:w-56 bg-surface border border-line focus:border-brand"
           >
             <option value="">全部账号</option>
             {accounts.map(
@@ -75,13 +75,13 @@ export const OrderFilterBar: React.FC<OrderFilterBarProps> = ({
           </select>
         </div>
         <div className="relative group w-full md:w-auto">
-          <Search className="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-brand transition-colors" />
+          <Search className="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-muted group-focus-within:text-brand transition-colors" />
           <input
             type="text"
             placeholder="搜索订单号/商品/买家..."
             value={searchText}
             onChange={handleSearchChange}
-            className="ios-input pl-10 pr-4 py-2.5 rounded-xl w-full md:w-64 bg-white border-none shadow-sm focus:ring-0"
+            className="ios-input pl-10 pr-4 py-2.5 rounded-xl w-full md:w-64 bg-surface border border-line focus:border-brand focus:ring-0"
           />
         </div>
       </div>

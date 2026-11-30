@@ -102,12 +102,12 @@ const OrderList: React.FC = () => {
   return (
     <div className="min-w-0 space-y-8 animate-fade-in">
       <PageHeader title="订单中心" description="查看所有闲鱼交易记录与状态。">
-        <div className="flex items-center gap-3">
-            <button onClick={loadOrders} className="p-3 rounded-2xl bg-white border border-gray-100 text-gray-600 hover:bg-gray-50 hover:text-ink transition-colors shadow-sm">
-                <RefreshCw className={`w-5 h-5 ${loading ? 'animate-spin' : ''}`} />
+        <div className="flex items-center gap-2.5">
+            <button onClick={loadOrders} aria-label="刷新订单列表" className="p-2.5 rounded-xl bg-surface border border-line text-muted hover:border-brand hover:text-brand transition-colors" title="刷新订单列表">
+                <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
             </button>
-            <button onClick={handleSync} className="ios-btn-primary px-6 py-3 rounded-2xl font-bold shadow-lg shadow-blue-200 text-sm flex items-center gap-2">
-                <Truck className="w-5 h-5" />
+            <button onClick={handleSync} className="ios-btn-primary px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-brand-soft">
+                <Truck className="w-4 h-4" />
                 一键同步订单
             </button>
         </div>
