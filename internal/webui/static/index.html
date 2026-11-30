@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      /* 首帧前应用已保存的主题偏好，避免深色模式用户先看到白屏闪烁；失败时保持浅色。 */
+      try {
+        var pref = localStorage.getItem('ydisks.theme.v1');
+        var dark = pref === 'dark' || (pref !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (e) {}
+    </script>
+    <title>怪兽科技 · 闲鱼工作台 - 自动发货与管家系统</title>
+    <meta name="description" content="怪兽科技 · 闲鱼工作台 - 自动回复、自动发货、订单管理、AI智能议价一体化解决方案" />
+    <script type="module" crossorigin src="/static/assets/index-WmNs1ZRM.js"></script>
+    <link rel="modulepreload" crossorigin href="/static/assets/react-vendor-Bf9ELcll.js">
+    <link rel="modulepreload" crossorigin href="/static/assets/vendor-MPw9mnqr.js">
+    <link rel="modulepreload" crossorigin href="/static/assets/chat-api-c5z49P7L.js">
+    <link rel="modulepreload" crossorigin href="/static/assets/icons-vendor-85dwEhft.js">
+    <link rel="modulepreload" crossorigin href="/static/assets/chat-items-BIvxmRmd.js">
+    <link rel="modulepreload" crossorigin href="/static/assets/rules-reply-controls-DFY24_ZX.js">
+    <link rel="modulepreload" crossorigin href="/static/assets/rules-reply-editor-DpkbaDoY.js">
+    <link rel="modulepreload" crossorigin href="/static/assets/chat-runtime-DlZTIaMq.js">
+    <link rel="stylesheet" crossorigin href="/static/assets/vendor-DUblxfbA.css">
+    <link rel="stylesheet" crossorigin href="/static/assets/index-BYNCA4b9.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
